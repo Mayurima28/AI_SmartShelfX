@@ -1,0 +1,35 @@
+# Java crash logs
+hs_err_pid*.log
+replay_pid*.log
+
+# Eclipse metadata
+.metadata/
+
+# VS Code
+.vscode/
+
+# Maven
+backend/target/
+backend/.mvn/
+backend/mvnw
+backend/mvnw.cmd
+
+# Node modules
+finalFrontend_Infosys/node_modules/
+finalFrontend_Infosys/dist/
+finalFrontend_Infosys/.env
+finalFrontend_Infosys/.env.local
+
+# IDE
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+logs/
